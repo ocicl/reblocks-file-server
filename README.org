@@ -1,0 +1,9 @@
+* reblocks-file-server
+
+A file server widget for the Reblocks web framework.
+
+|---------+--------------------------------------------------------------|
+| source  | git:https://github.com/40ants/reblocks-file-server.git       |
+| commit  | 118aa66                                                      |
+| systems | reblocks-file-server                                         |
+|---------+--------------------------------------------------------------|
